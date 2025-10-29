@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-groq
+langchain-community
+langchain-experimental
+wikipedia
+python-dotenv
+numexpr
